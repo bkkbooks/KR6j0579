@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR6j0579/v1
+canonical_location: https://kanripo.org/bkk/KR6j0579/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說稱讚如來功德神呪經
+  identifiers:
+    alt_id:
+    - T21n1349
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1349.xml
+    old_id: T21n1349
+  edition:
+    short: bkk
+editions:
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0579_000.yaml, hash: 'sha256:0182d505cce14f6933f15cef587dd8bb21d8d03f89b75ddf3fb09fdd7c643a56'}
+  - {seq: 1, filename: KR6j0579_001.yaml, hash: 'sha256:613757c744a9646681fd0ef0ad2a75d10b67fc0da8d4bb522eca9a258db12deb'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0579_001.markers.yaml, hash: 'sha256:12e70678f86b0cb3c1edd29718a86b73d8608c006d4189800a85b1d05bf8a992'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0579_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1019
+  label: '佛說稱讚如來功德神呪經一
+
+    卷'
+  type: juan
+  level: 1
+hash: sha256:322c81c4cd4fc77bd062749a8ea2fba11af6984968a01337edda47082f0e7af0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

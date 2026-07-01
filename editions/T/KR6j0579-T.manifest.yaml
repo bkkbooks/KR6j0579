@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6j0579/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0579/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說稱讚如來功德神呪經
+  identifiers:
+    krp: KR6j0579
+    cbeta: T21n1349
+    cbeta_old_id: T21n1349
+    authorityid: CA0000446
+    json_key: T1349
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1349.xml
+    old_id: T21n1349
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0579_000-T.yaml, hash: 'sha256:0182d505cce14f6933f15cef587dd8bb21d8d03f89b75ddf3fb09fdd7c643a56'}
+  - {seq: 1, filename: KR6j0579_001-T.yaml, hash: 'sha256:e015b43b33e0a8224b3799505f1b702935de68dc324f1e2037d30b18fdd1c8a2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0579_000-T.markers.yaml, hash: 'sha256:1749d5a8174696bcf9fedd9184b16dbcf594f6f223244f7b31e042f6f7b08f81'}
+  - {seq: 1, role: markers, filename: assets/KR6j0579_001-T.markers.yaml, hash: 'sha256:3f8cf204fd1a6216cfec636021d0bc1e24cd13975d9cf8e1138582365f70cb6d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0579_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1019
+  label: '佛說稱讚如來功德神呪經一
+
+    卷'
+  type: juan
+  level: 1
+hash: sha256:5fa9eac3e5d7347b505943db33c45293f4f3936ea32e941b0eff317d840cdc38
